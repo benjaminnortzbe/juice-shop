@@ -7,7 +7,7 @@
 
 # dependencies
 /node_modules
-package-lock.json
+# package-lock.json — committed intentionally so Aikido SCA can resolve exact dependency versions
 
 # IDEs and editors
 /.idea
